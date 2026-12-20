@@ -58,4 +58,8 @@ dependencies {
     implementation 'org.glassfish:javax.json:1.1.4'
     implementation 'javax.jmdns:jmdns:3.4.1'
     implementation 'commons-io:commons-io:2.16.1'
+        implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'com.google.zxing:core:3.5.3'
+    implementation 'dev.mobile:dadb:1.2.7'
+
 }
